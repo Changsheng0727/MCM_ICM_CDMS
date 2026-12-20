@@ -166,3 +166,11 @@ README 的结构参考了：
 - [18 讲课程大纲](docs/training-plan/06-18-lesson-syllabus.md)
 - [单讲课程设计索引](docs/training-plan/lessons/README.md)
 - [Python/Jupyter Notebook 索引](notebooks/README.md)
+
+
+## License
+
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
+This project is licensed under the MIT + NO CLAUDE License (MITNC-1.0). See [LICENSE](LICENSE) for details.
+
